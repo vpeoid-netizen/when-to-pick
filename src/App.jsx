@@ -100,7 +100,10 @@ function Header() {
           <img src="/media/parsu.png" alt="" width="44" height="43" />
           <span>
             <strong>When to Pick?</strong>
-            <small>Butterfly pea harvest study</small>
+            <small>
+              Science-driven harvest optimization of butterfly pea for
+              functional food innovation
+            </small>
           </span>
         </a>
         <nav className="desk-nav" aria-label="Page">
